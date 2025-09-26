@@ -34,14 +34,14 @@ Optimized layout and colors for clarity and storytelling
 
 Overall KPIs:
 
-  Total Sales: $2.3M**
+  Total Sales: $2.3M
   Total Orders: 9,994
   Total Quantity Sold: 38,000
   Total Profit: $286K
 
 Category Performance:
 
-Technology led with $0.84M*l in sales.
+Technology led with $0.84M in sales.
 
 Regional Performance:
 
